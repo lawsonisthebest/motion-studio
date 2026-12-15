@@ -10,36 +10,17 @@
 
 ## Install
 
-Requires Git and Node.js 18+ (Node 20/22 recommended). No API key is required for the core tools. The package uses portable Agent Skills, not a marketplace runtime or an MCP server.
+Paste this into the AI coding app you already use:
 
-### Ask your AI to install it
-
-Copy this repository's actual GitHub URL from your browser and paste it into Codex, OpenClaw, OpenCode, or Claude Code along with:
-
-> Clone this repository. Read AGENTS.md and README.md, inspect install.mjs, and install Motion Studio for the coding agent I am currently using. Run npm test, verify the seven skills are installed, and tell me how to start a video project. Do not overwrite an existing installation without permission. Do not purchase anything or install optional paid services.
-
-### Manual installation
-
-Clone the repository using its actual URL, enter the checkout, then run the matching command:
-
-```sh
-node install.mjs codex
-# or
-node install.mjs openclaw
-node install.mjs opencode
-node install.mjs claude
+```text
+Install this plugin: https://github.com/lawsonisthebest/motion-studio
 ```
 
-Choose **one** agent. The installer copies seven self-contained skill folders, including the main toolkit. Start a fresh agent session and say `Use motion-studio to create an animated video.` Use `--dest <path>` for a custom workspace, `--dry-run` to inspect the destination, and `--force` only when you want to merge updates into existing skill folders.
+Approve any trust prompt. If the skills don't appear immediately, start a new session.
 
-| Agent | Default skill root |
-| --- | --- |
-| Codex | `~/.agents/skills/` |
-| OpenClaw | `~/.openclaw/workspace/skills/` |
-| OpenCode | `~/.config/opencode/skills/` |
-| Claude Code | `~/.claude/skills/` |
+Try asking **“Use Motion Studio to storyboard a 15-second game trailer in the neon arcade style.”**
 
-Custom workspaces and product versions may use different locations. If your agent does not discover the skills, consult its documentation and use `--dest`. Codex also offers a skill installer; the repository skill path is `skills/motion-studio`, but install all seven directories for the complete toolkit. See [agent setup](docs/INSTALL.md).
+Your agent needs access to GitHub and permission to install plugins or write local skills. All seven skills, 30 style guides and the offline gallery install without Node.js or a separate Claude installation. Only the optional project CLI and Remotion workflow need Node.js. [Installation details for agents](docs/INSTALL.md).
 
 ## Style catalog
 
@@ -125,7 +106,9 @@ These are **actual rendered silent motion studies** from the included SVG engine
 | `motion-commerce` | Optional product and commerce videos |
 | `motion-kandovo` | Optional premium dark UI style for Kandovo |
 
-### Create a real project
+### Optional Remotion workflow
+
+These developer commands require Node.js 18+. Skip this section for plugin installation.
 
 From the repository root:
 
@@ -160,7 +143,9 @@ npm test
 
 The core suite has 40 automated tests, including 540 style/frame/format combinations, deterministic SVG output, escaping, manifest examples, invalid timelines, unsafe paths, installers, scaffold creation and WAV signatures. Additional preview checks generated 90 actual stills and eight 9-second MP4s. The gallery was opened via injected local HTML in Chromium and tested for search, selection and reset. See [test report](docs/TESTING.md).
 
-GitHub Actions is configured for Windows, macOS and Linux core tests and a Remotion render smoke test. **The hosted CI and full Remotion export have not yet run.** The bundled MP4 examples are rendered via the standalone SVG engine with CairoSVG and FFmpeg. The starter is not a full animation editor, modeler, automatic AI video generator or speech-to-text service. More advanced 3D or audio-reactive work requires a suitable renderer/audio-analysis pipeline. Check Remotion's licensing for your use.
+GitHub Actions is configured for Windows, macOS and Linux core tests and a Remotion render smoke test. CI checks a short render. Review your full export separately.
+
+The bundled MP4 examples are rendered via the standalone SVG engine with CairoSVG and FFmpeg. The starter is not a full animation editor, modeler, automatic AI video generator or speech-to-text service. More advanced 3D or audio-reactive work requires a suitable renderer/audio-analysis pipeline. Check Remotion's licensing for your use.
 
 ## Repository layout
 

@@ -1,6 +1,6 @@
 ---
 name: motion-studio
-description: Create, plan, animate, render, review and revise videos for any creator: short-form, explainers, music visuals, title sequences, 2D/3D motion, documentaries, product videos and social content. Choose a suitable style from 30 presets; no default niche.
+description: Create, plan, animate, render, review and revise videos for any creator, including short-form, explainers, music visuals, title sequences, 2D/3D motion, documentaries, product videos and social content. Choose a suitable style from 30 presets; no default niche.
 ---
 # Motion Studio
 

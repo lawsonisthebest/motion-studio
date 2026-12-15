@@ -1,0 +1,11 @@
+{
+  "name": "lawsonisthebest",
+  "owner": { "name": "lawsonisthebest" },
+  "plugins": [
+    {
+      "name": "motion-studio",
+      "source": "./",
+      "description": "Plan and produce videos with seven skills, 30 styles and an offline gallery."
+    }
+  ]
+}
