@@ -1,0 +1,38 @@
+{
+  "brand": "",
+  "style": "kandovo-v4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "Everything in view.",
+      "visual": "panel",
+      "metric": "Your workspace",
+      "detail": "Interface concept"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "Stay in sync.",
+      "visual": "glass"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "One clear workflow.",
+      "visual": "steps",
+      "steps": [
+        "Plan",
+        "Create",
+        "Review"
+      ]
+    }
+  ]
+}

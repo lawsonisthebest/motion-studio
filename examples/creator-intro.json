@@ -1,0 +1,36 @@
+{
+  "brand": "",
+  "style": "kinetic-type",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "Make it yours.",
+      "visual": "type",
+      "word1": "MAKE",
+      "word2": "MORE"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "A new perspective.",
+      "visual": "title",
+      "detail": "The creative process",
+      "layout": "visual-first"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "See you next time.",
+      "visual": "cta",
+      "detail": "Subscribe"
+    }
+  ]
+}

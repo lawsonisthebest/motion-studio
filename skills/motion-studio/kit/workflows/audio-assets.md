@@ -1,0 +1,5 @@
+# Sound and asset workflow
+
+Prefer user-supplied voiceover and assets; no paid service without permission. Measure with ffprobe: `ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 voice.mp3`. For exact word timing use user-supplied timestamps or available local ASR; verify transcription. Never invent alignment. Set project duration and last scene end to measured audio duration. Snap scene boundaries to frames if practical.
+
+SFX library: click (UI), whoosh (transition), confirm (completion), impact (hook), tick (counter), pop (2D shapes), sweep (reveal), soft-rise (build). Generate using `node <kit>/cli.mjs sfx <folder>`. Local synthesis, 44.1kHz 16-bit mono WAV, no sampled music. Use sparingly; do not cover speech. Starter uses audio volume 0.22 for effects, adjust after listening. Check peak/clipping and perceived loudness with actual render; normalization is not automatic. Use assets only with appropriate rights and clear origin. Real customer endorsements and product imagery require permission and accurate context.

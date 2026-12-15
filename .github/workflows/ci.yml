@@ -1,0 +1,32 @@
+name: Toolkit checks
+on: [push, pull_request]
+jobs:
+  core:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: [20, 22]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+  remotion-smoke:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: skills/motion-studio/kit/remotion
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm run still
+      - run: npx remotion render src/index.jsx Style-clean-2d out/smoke.mp4 --frames=0-29 --scale=0.5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: remotion-smoke
+          path: skills/motion-studio/kit/remotion/out/

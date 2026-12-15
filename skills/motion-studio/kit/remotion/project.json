@@ -1,0 +1,37 @@
+{
+  "brand": "",
+  "style": "clean-2d",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "Start with an idea.",
+      "visual": "orbit"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "Make it tangible.",
+      "visual": "compare",
+      "left": "Sketch",
+      "right": "Build",
+      "layout": "visual-first",
+      "sfx": "sfx/click.wav"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "Share your story.",
+      "visual": "title",
+      "detail": "Create something",
+      "sfx": "sfx/confirm.wav"
+    }
+  ]
+}

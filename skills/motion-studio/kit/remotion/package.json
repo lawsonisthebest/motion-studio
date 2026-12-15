@@ -1,0 +1,17 @@
+{
+  "name": "motion-studio-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx Campaign out/campaign.mp4 --props=project.json",
+    "still": "remotion still src/index.jsx Campaign out/still.png --frame=90 --props=project.json"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.419",
+    "@remotion/cli": "4.0.419"
+  }
+}

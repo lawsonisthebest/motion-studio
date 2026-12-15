@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+import fs from 'node:fs';import path from 'node:path';import os from 'node:os';import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));const args=process.argv.slice(2);const val=k=>args[args.indexOf(k)+1];const agent=args[0];const targets={codex:'.agents/skills',openclaw:'.openclaw/workspace/skills',opencode:'.config/opencode/skills',claude:'.claude/skills'};
+if(!targets[agent]){console.error('Usage: node install.mjs codex|openclaw|opencode|claude [--dest PATH] [--force] [--dry-run]');process.exit(1)}
+const dest=path.resolve(args.includes('--dest')?val('--dest'):path.join(os.homedir(),targets[agent]));const src=path.join(root,'skills');const names=fs.readdirSync(src).filter(x=>fs.existsSync(path.join(src,x,'SKILL.md')));const collisions=names.filter(n=>fs.existsSync(path.join(dest,n)));if(collisions.length&&!args.includes('--force')){console.error('Existing skills: '+collisions.join(', ')+'; choose --force to merge or --dest to install elsewhere.');process.exit(1)}
+if(!args.includes('--dry-run')){fs.mkdirSync(dest,{recursive:true});for(const n of names)fs.cpSync(path.join(src,n),path.join(dest,n),{recursive:true,force:args.includes('--force'),errorOnExist:!args.includes('--force')});}
+console.log(`${args.includes('--dry-run')?'Would install':'Installed'} ${names.length} skills in ${dest}. Start a fresh agent session.`);

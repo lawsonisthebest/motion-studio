@@ -1,0 +1,33 @@
+{
+  "brand": "",
+  "style": "pixel-world",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "A new world.",
+      "visual": "pixel"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "Ready to explore?",
+      "visual": "arcade"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "Next level.",
+      "visual": "type",
+      "word1": "LEVEL",
+      "word2": "UP"
+    }
+  ]
+}

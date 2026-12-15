@@ -1,0 +1,33 @@
+{
+  "brand": "",
+  "style": "film-noir",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "Stories in the shadows.",
+      "visual": "noir"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "Look a little closer.",
+      "visual": "documentary",
+      "detail": "Chapter one"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "A different perspective.",
+      "visual": "title",
+      "detail": "An original short"
+    }
+  ]
+}

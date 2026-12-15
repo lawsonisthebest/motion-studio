@@ -1,0 +1,32 @@
+{
+  "brand": "",
+  "style": "lofi-collage",
+  "width": 1080,
+  "height": 1080,
+  "fps": 30,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "Find the texture.",
+      "visual": "collage"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "Layer by layer.",
+      "visual": "paper"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "Keep making.",
+      "visual": "quote",
+      "detail": "Start before you feel ready."
+    }
+  ]
+}

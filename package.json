@@ -1,0 +1,1 @@
+{"name":"motion-studio-toolkit","version":"3.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs","styles":"node skills/motion-studio/kit/cli.mjs list"},"engines":{"node":">=18"}}

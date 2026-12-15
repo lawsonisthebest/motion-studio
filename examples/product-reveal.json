@@ -1,0 +1,32 @@
+{
+  "brand": "",
+  "style": "cinematic-3d",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "A new dimension.",
+      "visual": "mesh"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "Designed with intent.",
+      "visual": "architecture"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "Discover the details.",
+      "visual": "title",
+      "detail": "Concept showcase"
+    }
+  ]
+}

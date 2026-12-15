@@ -1,0 +1,36 @@
+{
+  "brand": "",
+  "style": "clean-2d",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 9,
+  "audio": "",
+  "audioVolume": 1,
+  "showProgress": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "caption": "Ideas in orbit.",
+      "visual": "cosmic"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "caption": "Connect the dots.",
+      "visual": "orbit"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "caption": "From idea to model.",
+      "visual": "steps",
+      "steps": [
+        "Observe",
+        "Hypothesize",
+        "Test"
+      ]
+    }
+  ]
+}
