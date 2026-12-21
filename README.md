@@ -1,6 +1,6 @@
 <h1 align="center">Motion Studio Pro</h1>
 <p align="center">Seven creative skills for your AI agent. Plan a shot, animate a title and refine the cut.</p>
-<p align="center"><strong><a href="https://lawsonisthebest.github.io/motion-studio/">▶ Watch the five films</a>　 · 　<a href="https://agensi.io/skills/motion-studio-pro">Get Pro on Agensi · $5 once ↗</a></strong></p>
+<p align="center"><strong><a href="https://lawsonisthebest.github.io/motion-studio/">▶ Watch the five films</a>　 · 　<a href="https://agensi.io/skills/motion-studio-pro">Get Pro on Agensi ↗</a></strong></p>
 
 <a href="https://lawsonisthebest.github.io/motion-studio/#studio"><img width="100%" src="films/night-shift.gif" alt="Night Shift radio title with a flowing orange and violet particle sculpture"></a>
 
@@ -19,8 +19,8 @@ Watch the Quick cuts editor turn a radio show brief into a moving title. Follow 
 
 Start with the offline Quick cuts editor for six-second titles. Explore 30 style guides and 12 editable examples, then use the production skills to plan and build longer projects. The four concept films use custom animation code and separate scores. Their source files and soundtracks are outside the pack.
 
-**[Motion Studio Pro on Agensi · $5 one-time purchase](https://agensi.io/skills/motion-studio-pro)**  
-Purchase and installation go through Agensi once the listing passes review. This repository contains previews only.
+**[Motion Studio Pro on Agensi · One-time purchase](https://agensi.io/skills/motion-studio-pro)**  
+Purchase and install through Agensi. This repository contains previews only.
 
 ---
 
